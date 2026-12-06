@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="40" viewBox="0 0 212 40" role="img" aria-label="Connect on LinkedIn">
+  <title>Connect on LinkedIn</title>
+  <rect width="212" height="40" rx="12" fill="#f8fafc" />
+  <rect x="0.5" y="0.5" width="211" height="39" rx="11.5" fill="none" stroke="#dbe2ec" />
+  <g transform="translate(18, 12)"><path fill="#4f46e5" d="M14.22 0H1.78C.8 0 0 .77 0 1.72v12.56C0 15.23.8 16 1.78 16h12.44c.98 0 1.78-.77 1.78-1.72V1.72C16 .77 15.2 0 14.22 0zM4.75 13.64H2.37V6h2.38v7.64zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zM13.64 13.64h-2.37V9.92c0-.89-.02-2.03-1.24-2.03-1.24 0-1.43.97-1.43 1.96v3.79H6.23V6h2.28v1.04h.03c.32-.6 1.09-1.24 2.25-1.24 2.41 0 2.85 1.58 2.85 3.64v4.2z" /></g>
+  <text x="44" y="24.5" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Connect on LinkedIn</text>
+  <text x="194" y="24.5" text-anchor="end" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">↗</text>
+</svg>

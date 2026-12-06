@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Shubh Srivastava — Computer Science Student · Systems, Cryptography &amp; Full-Stack Builder">
+  <title>Shubh Srivastava — GitHub Profile</title>
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f5f7ff" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0891b2" />
+    </linearGradient>
+    <radialGradient id="auroraRight" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="dotMaskGrad" cx="80%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#cbd5e1" />
+    </pattern>
+    <mask id="dotFadeMask">
+      <rect width="880" height="236" fill="url(#dotMaskGrad)" />
+    </mask>
+    <clipPath id="heroClip">
+      <rect width="880" height="236" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="880" height="236" fill="url(#heroBg)" />
+    <rect width="880" height="236" fill="url(#dotGrid)" mask="url(#dotFadeMask)" />
+    <rect width="880" height="236" fill="url(#auroraRight)" />
+
+    <!-- Subtle top accent hairline -->
+    <rect x="0" y="0" width="880" height="2" fill="url(#accentGrad)" opacity="0.75" />
+
+    <!-- Right-side ZKP Cryptographic Lattice -->
+    <g>
+      <circle cx="738" cy="118" r="88" fill="none" stroke="#4f46e5" stroke-opacity="0.14" stroke-dasharray="3 6" />
+      <circle cx="738" cy="118" r="50" fill="none" stroke="#0891b2" stroke-opacity="0.12" stroke-dasharray="2 5" />
+    <line x1="796.9" y1="84.0" x2="796.9" y2="152.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="796.9" y1="152.0" x2="738.0" y2="186.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="186.0" x2="679.1" y2="152.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="679.1" y1="152.0" x2="679.1" y2="84.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="679.1" y1="84.0" x2="738.0" y2="50.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="50.0" x2="796.9" y2="84.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="86.0" x2="765.7" y2="134.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="86.0" x2="738.0" y2="118.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="765.7" y1="134.0" x2="710.3" y2="134.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="765.7" y1="134.0" x2="738.0" y2="118.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="710.3" y1="134.0" x2="738.0" y2="86.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="710.3" y1="134.0" x2="738.0" y2="118.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="86.0" x2="738.0" y2="50.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="738.0" y1="86.0" x2="796.9" y2="84.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="765.7" y1="134.0" x2="796.9" y2="152.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="765.7" y1="134.0" x2="738.0" y2="186.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="710.3" y1="134.0" x2="679.1" y2="152.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <line x1="710.3" y1="134.0" x2="679.1" y2="84.0" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.1" />
+    <circle cx="796.9" cy="84.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="796.9" cy="152.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="738.0" cy="186.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="679.1" cy="152.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="679.1" cy="84.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="738.0" cy="50.0" r="3.4" fill="#f8fafc" stroke="#4f46e5" stroke-width="1.5" />
+    <circle cx="738.0" cy="86.0" r="3.8" fill="#0891b2" fill-opacity="0.9" />
+    <circle cx="765.7" cy="134.0" r="3.8" fill="#0891b2" fill-opacity="0.9" />
+    <circle cx="710.3" cy="134.0" r="3.8" fill="#0891b2" fill-opacity="0.9" />
+
+      <!-- Central Verifier Core -->
+      <circle cx="738" cy="118" r="14" fill="#4f46e5" fill-opacity="0.14">
+        <animate attributeName="r" values="12;19;12" dur="4.2s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0.22;0.04;0.22" dur="4.2s" repeatCount="indefinite" />
+      </circle>
+      <polygon points="738,110 746,118 738,126 730,118" fill="url(#accentGrad)" />
+      <circle cx="738" cy="118" r="2.2" fill="#ffffff" />
+
+      <!-- Animated Proof Packets -->
+      <circle r="2.6" fill="#0891b2">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 796.9 84.0 L 796.9 152.0 L 738.0 186.0 L 679.1 152.0 L 679.1 84.0 L 738.0 50.0 Z" />
+      </circle>
+      <circle r="2.3" fill="#4f46e5">
+        <animateMotion dur="6.5s" repeatCount="indefinite" path="M 738.0 86.0 L 765.7 134.0 L 710.3 134.0 Z" />
+      </circle>
+      <circle r="2.2" fill="#059669">
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 679.1 84.0 L 710.3 134.0 L 738.0 118.0 L 738.0 86.0 L 796.9 84.0" />
+      </circle>
+    </g>
+
+    <!-- Left Editorial Content -->
+    <g transform="translate(38, 32)">
+      <!-- Status Badge -->
+      <rect x="0" y="0" width="337" height="26" rx="13" fill="#ffffff" stroke="#dbe2ec" />
+      <circle cx="15" cy="13" r="4" fill="#059669">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="27" y="17" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4">OPEN TO COLLABORATION  ·  @shubh-srivastava</text>
+
+      <!-- Display Name -->
+      <text x="0" y="82" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2">Shubh Srivastava<tspan fill="url(#accentGrad)">.</tspan></text>
+
+      <!-- Positioning Line -->
+      <text x="0" y="112" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Computer Science Student · Systems, Cryptography &amp; Full-Stack Builder</text>
+
+      <!-- Divider -->
+      <line x1="0" y1="136" x2="515" y2="136" stroke="#dbe2ec" stroke-width="1" />
+
+      <!-- Terminal Prompt Line -->
+      <g transform="translate(0, 165)">
+        <text x="0" y="0" fill="#4f46e5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">❯</text>
+        <text x="18" y="0" fill="#0f172a" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">building from first principles — C++, ZKP, ML &amp; React</text>
+        <rect x="424.1" y="-11" width="7.5" height="14" rx="1.5" fill="#0891b2">
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite" />
+        </rect>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="879" height="235" rx="15.5" fill="none" stroke="#dbe2ec" />
+</svg>

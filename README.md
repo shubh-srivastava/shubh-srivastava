@@ -1,39 +1,63 @@
 <div align="center">
-  <h2>Shubh Srivastava</h2>
-  <p><strong>Computer Science Student | Problem Solver | Full-Stack Builder</strong></p>
-  <p>
-    I build end-to-end systems with C++, Python, JavaScript, SQL, and React,
-    with a strong interest in blockchain, cryptography, zero-knowledge proofs,
-    machine learning, and secure scalable software.
-  </p>
 
-  <h3><code>shubh@github ~ $ ./contributions.sh</code></h3>
-  <img src="./contrib-heatmap.svg" width="860" alt="Shubh Srivastava GitHub contribution heatmap" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Shubh Srivastava — Systems, Cryptography & Full-Stack Builder" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-  <br><br>
+<br />
 
-  <h3><code>shubh@github ~ $ whoami</code></h3>
-  <table>
-    <tr>
-      <td valign="top">
-        <img src="./shubh-ascii.svg" width="370" alt="Shubh Srivastava ASCII portrait" />
-      </td>
-      <td valign="top">
-        <img src="./info-card.svg" width="490" alt="Shubh Srivastava profile information" />
-      </td>
-    </tr>
-  </table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img alt="Shubh Srivastava — Profile overview, GitHub telemetry, and core stack" src="./assets/bento-dark.svg" width="100%" />
+</picture>
 
-  <br>
+<br />
 
-  <p>
-    <a href="https://github.com/shubh-srivastava?tab=repositories">
-      <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
-    </a>
-    <a href="https://www.linkedin.com/in/srivastavashubh/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-  </p>
+<p align="center">
+  <a href="https://github.com/shubh-srivastava/Secure-IP-Ownership-Verification-Using-Blockchain-and-ZKP">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-zkp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-zkp-light.svg" />
+      <img alt="Secure IP Ownership (Blockchain + ZKP)" src="./assets/project-zkp-dark.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/shubh-srivastava/ML_project_demo_2025">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-ml-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-ml-light.svg" />
+      <img alt="End-to-End ML Pipeline & Benchmark" src="./assets/project-ml-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-  <p><em>I enjoy solving challenging problems and building systems that balance performance, security, and usability.</em></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="Shubh Srivastava — GitHub contribution activity" src="./assets/activity-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/shubh-srivastava?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg" />
+      <img alt="Explore Repositories" src="./assets/link-github-dark.svg" width="212" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/srivastavashubh/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
+      <img alt="Connect on LinkedIn" src="./assets/link-linkedin-dark.svg" width="212" />
+    </picture>
+  </a>
+</p>
+
 </div>
