@@ -6,7 +6,7 @@
   <!-- Header -->
   <text x="22" y="29" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">CONTRIBUTION GRAPH</text>
   <rect x="490" y="14" width="368" height="22" rx="11" fill="#ffffff" stroke="#dbe2ec" />
-  <text x="674.0" y="28.5" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500">648 contributions  ·  153d best streak  ·  153d current</text>
+  <text x="674.0" y="28.5" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="500">650 contributions  ·  154d best streak  ·  154d current</text>
 
   <!-- Month & Weekday Labels -->
   <text x="54" y="53" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Dec</text>
@@ -396,7 +396,8 @@
     <rect x="834" y="94" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>2 contributions on 2026-12-08</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.602s" fill="freeze" /></rect>
     <rect x="834" y="109" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>2 contributions on 2026-12-09</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.617s" fill="freeze" /></rect>
     <rect x="834" y="124" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>1 contributions on 2026-12-10</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.632s" fill="freeze" /></rect>
-    <rect x="834" y="139" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>1 contributions on 2026-12-11</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.647s" fill="freeze" /></rect>
+    <rect x="834" y="139" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>2 contributions on 2026-12-11</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.647s" fill="freeze" /></rect>
+    <rect x="834" y="154" width="12" height="12" rx="3" fill="#e0e7ff" opacity="0"><title>1 contributions on 2026-12-12</title><animate attributeName="opacity" from="0" to="1" dur="0.32s" begin="0.662s" fill="freeze" /></rect>
   </g>
 
   <!-- Footer -->
