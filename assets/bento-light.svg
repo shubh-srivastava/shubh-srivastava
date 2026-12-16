@@ -50,23 +50,23 @@
 
     <!-- 3 KPIs -->
     <g transform="translate(518, 68)">
-      <text x="0" y="0" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">654</text>
+      <text x="0" y="0" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">656</text>
       <text x="0" y="16" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">1y contribs</text>
     </g>
     <g transform="translate(640, 68)">
-      <text x="0" y="0" fill="#4f46e5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">156d</text>
+      <text x="0" y="0" fill="#4f46e5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">157d</text>
       <text x="0" y="16" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">best streak</text>
     </g>
     <g transform="translate(760, 68)">
-      <text x="0" y="0" fill="#0891b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">352</text>
+      <text x="0" y="0" fill="#0891b2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">353</text>
       <text x="0" y="16" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">active days</text>
     </g>
 
     <!-- Monthly Momentum Sparkline -->
     <line x1="518.0" y1="142.0" x2="858.0" y2="142.0" stroke="#e2e8f0" stroke-width="1" />
-    <path d="M 518.0 122.9 C 542.3 122.9, 542.3 123.3, 566.6 123.3 C 590.9 123.3, 590.9 120.4, 615.1 120.4 C 639.4 120.4, 639.4 116.4, 663.7 116.4 C 688.0 116.4, 688.0 116.4, 712.3 116.4 C 736.6 116.4, 736.6 117.1, 760.9 117.1 C 785.1 117.1, 785.1 106.0, 809.4 106.0 C 833.7 106.0, 833.7 127.6, 858.0 127.6 L 858.0 142.0 L 518.0 142.0 Z" fill="url(#sparkArea)" />
-    <path d="M 518.0 122.9 C 542.3 122.9, 542.3 123.3, 566.6 123.3 C 590.9 123.3, 590.9 120.4, 615.1 120.4 C 639.4 120.4, 639.4 116.4, 663.7 116.4 C 688.0 116.4, 688.0 116.4, 712.3 116.4 C 736.6 116.4, 736.6 117.1, 760.9 117.1 C 785.1 117.1, 785.1 106.0, 809.4 106.0 C 833.7 106.0, 833.7 127.6, 858.0 127.6" fill="none" stroke="url(#sparkStroke)" stroke-width="2" stroke-linecap="round" />
-    <circle cx="518.0" cy="122.9" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="566.6" cy="123.3" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="615.1" cy="120.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="663.7" cy="116.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="712.3" cy="116.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="760.9" cy="117.1" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="809.4" cy="106.0" r="3.4" fill="#0891b2" stroke="#f8fafc" stroke-width="1.6" /><circle cx="858.0" cy="127.6" r="3" fill="#4f46e5" stroke="#f8fafc" stroke-width="1.5" />
+    <path d="M 518.0 122.9 C 542.3 122.9, 542.3 123.3, 566.6 123.3 C 590.9 123.3, 590.9 120.4, 615.1 120.4 C 639.4 120.4, 639.4 116.4, 663.7 116.4 C 688.0 116.4, 688.0 116.4, 712.3 116.4 C 736.6 116.4, 736.6 117.1, 760.9 117.1 C 785.1 117.1, 785.1 106.0, 809.4 106.0 C 833.7 106.0, 833.7 126.9, 858.0 126.9 L 858.0 142.0 L 518.0 142.0 Z" fill="url(#sparkArea)" />
+    <path d="M 518.0 122.9 C 542.3 122.9, 542.3 123.3, 566.6 123.3 C 590.9 123.3, 590.9 120.4, 615.1 120.4 C 639.4 120.4, 639.4 116.4, 663.7 116.4 C 688.0 116.4, 688.0 116.4, 712.3 116.4 C 736.6 116.4, 736.6 117.1, 760.9 117.1 C 785.1 117.1, 785.1 106.0, 809.4 106.0 C 833.7 106.0, 833.7 126.9, 858.0 126.9" fill="none" stroke="url(#sparkStroke)" stroke-width="2" stroke-linecap="round" />
+    <circle cx="518.0" cy="122.9" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="566.6" cy="123.3" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="615.1" cy="120.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="663.7" cy="116.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="712.3" cy="116.4" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="760.9" cy="117.1" r="2" fill="#4f46e5" fill-opacity="0.65" /><circle cx="809.4" cy="106.0" r="3.4" fill="#0891b2" stroke="#f8fafc" stroke-width="1.6" /><circle cx="858.0" cy="126.9" r="3" fill="#4f46e5" stroke="#f8fafc" stroke-width="1.5" />
     <text x="518.0" y="156.0" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">May &#x27;26</text>
     <text x="688.0" y="156.0" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">peak 89/mo</text>
     <text x="858.0" y="156.0" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Dec &#x27;26</text>
